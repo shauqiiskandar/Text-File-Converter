@@ -1,0 +1,228 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.converter-boxes {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.upload-section, .download-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+h3 {
+  color: #555;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.drop-zone {
+  border: 3px dashed #667eea;
+  border-radius: 10px;
+  padding: 40px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f8f9ff;
+}
+
+.drop-zone:hover, .drop-zone.drag-over {
+  background: #e8ebff;
+  border-color: #764ba2;
+}
+
+.drop-zone p {
+  color: #666;
+  margin: 10px 0;
+}
+
+.browse-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.browse-btn:hover {
+  background: #5568d3;
+}
+
+#file-input {
+  display: none;
+}
+
+.file-info {
+  margin-top: 15px;
+  padding: 10px;
+  background: #e8f5e9;
+  border-radius: 6px;
+}
+
+.file-info.hidden {
+  display: none;
+}
+
+#filename {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.format-selector {
+  margin-top: 20px;
+}
+
+.format-selector label {
+  display: block;
+  color: #555;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.format-selector select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+}
+
+.format-selector select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.convert-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #764ba2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.convert-btn:hover:not(:disabled) {
+  background: #6a4190;
+  transform: translateY(-2px);
+}
+
+.convert-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.supported-formats {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.supported-formats ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.supported-formats li {
+  background: #f0f0f0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.download-zone {
+  min-height: 200px;
+  border: 2px dashed #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+  padding: 15px;
+  overflow: auto;
+}
+
+#file-preview {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #333;
+  margin: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.download-link {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  padding: 14px;
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.download-link:hover {
+  background: #218838;
+}
+
+.download-link.hidden {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .converter-boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .upload-section, .download-section {
+    width: 100%;
+    max-width: 400px;
+  }
+}

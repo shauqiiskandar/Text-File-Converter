@@ -1,0 +1,4 @@
+ To run:
+  cd "C:\Users\iquah\Desktop\codeSandbox\text_File_Converter"
+  node server.js
+  Then open http://localhost:3000

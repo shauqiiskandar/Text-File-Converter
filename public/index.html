@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text File Converter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Text File Converter</h1>
+
+    <div class="converter-boxes">
+      <div class="upload-section">
+        <h2>Upload</h2>
+        <div id="drop-zone" class="drop-zone">
+          <p>Drag & drop files here</p>
+          <p>or</p>
+          <button id="browse-btn" class="browse-btn">Choose File</button>
+          <input type="file" id="file-input" accept=".pdf,.docx,.md,.txt">
+        </div>
+        <div id="file-info" class="file-info hidden">
+          <p>Selected: <span id="filename"></span></p>
+        </div>
+
+        <div class="format-selector">
+          <label for="output-format">Output format:</label>
+          <select id="output-format">
+            <option value="docx">Word Document (.docx)</option>
+            <option value="md">Markdown (.md)</option>
+            <option value="txt">Plain Text (.txt)</option>
+            <option value="html">HTML (.html)</option>
+            <option value="pdf">PDF (.pdf)</option>
+          </select>
+        </div>
+
+        <button id="convert-btn" class="convert-btn" disabled>Convert</button>
+
+        <div class="supported-formats">
+          <h3>Supported Input Formats:</h3>
+          <ul id="supported-list">
+            <li>PDF (.pdf)</li>
+            <li>Word Document (.docx)</li>
+            <li>Markdown (.md)</li>
+            <li>Plain Text (.txt)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="download-section">
+        <h2>Download</h2>
+        <div id="download-zone" class="download-zone">
+          <pre id="file-preview"></pre>
+        </div>
+        <a id="download-link" class="download-link hidden">Download File</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
